@@ -37,7 +37,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Easy | 2026-06-18 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-06-17 |
 | [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-06-16 |
-| [The Threshold](./practice/sql/the-threshold) | SQL | Medium | 2026-06-15 |
+| [The Threshold](./practice/sql/the-threshold) | SQL | Hard | 2026-06-15 |
 | [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-06-14 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-06-14 |
 | [10 Lowest Uptime Services](./practice/sql/10-lowest-uptime-services) | SQL | Medium | 2026-06-10 |
