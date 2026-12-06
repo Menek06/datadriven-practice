@@ -21,7 +21,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-12 |
 | [Average Session Duration](./practice/sql/average-session-duration) | SQL | Medium | 2026-07-11 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-07-09 |
-| [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Easy | 2026-07-05 |
+| [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-07-05 |
 | [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-07-02 |
 | [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-06-28 |
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-06-27 |
