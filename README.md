@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Last Five Batch Jobs](./practice/sql/last-five-batch-jobs) | SQL | Easy | 2026-08-12 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-08-12 |
 | [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Hard | 2026-07-31 |
-| [Click Revenue](./practice/sql/click-revenue) | SQL | Easy | 2026-07-30 |
+| [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-07-30 |
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-07-29 |
 | [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-07-24 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-12 |
