@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [30-Day Page View Counts](./practice/sql/30-day-page-view-counts) | SQL | Medium | 2026-07-29 |
 | [Buyers Who Never Browsed](./practice/sql/buyers-who-never-browsed) | SQL | Medium | 2026-07-24 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-12 |
-| [Average Session Duration](./practice/sql/average-session-duration) | SQL | Medium | 2026-07-11 |
+| [Average Session Duration](./practice/sql/average-session-duration) | SQL | Hard | 2026-07-11 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-07-09 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-07-05 |
 | [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-07-02 |
