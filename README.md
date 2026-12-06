@@ -31,7 +31,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-06-23 |
 | [Top API Caller](./practice/sql/top-api-caller) | SQL | Medium | 2026-06-22 |
 | [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-06-22 |
-| [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Medium | 2026-06-21 |
+| [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Hard | 2026-06-21 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-06-20 |
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-06-19 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-06-18 |
