@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Top Accuracy Model](./practice/sql/top-accuracy-model) | SQL | Medium | 2026-06-21 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Easy | 2026-06-20 |
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Easy | 2026-06-19 |
-| [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Easy | 2026-06-18 |
+| [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-06-18 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-06-17 |
 | [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-06-16 |
 | [The Threshold](./practice/sql/the-threshold) | SQL | Hard | 2026-06-15 |
