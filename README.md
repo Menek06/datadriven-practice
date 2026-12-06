@@ -25,7 +25,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-07-02 |
 | [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-06-28 |
 | [Build Success vs Failure by Repo](./practice/sql/build-success-vs-failure-by-repo) | SQL | Medium | 2026-06-27 |
-| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Easy | 2026-06-26 |
+| [Category Sales Summary](./practice/sql/category-sales-summary) | SQL | Medium | 2026-06-26 |
 | [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-06-26 |
 | [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-06-24 |
 | [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-06-23 |
