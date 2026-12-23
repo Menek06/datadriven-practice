@@ -15,7 +15,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [After the Deploy](./practice/sql/after-the-deploy) | SQL | Medium | 2026-08-12 |
 | [Average Latency by Status](./practice/sql/average-latency-by-status) | SQL | Easy | 2026-08-12 |
 | [Largest CDN Response](./practice/sql/largest-cdn-response) | SQL | Easy | 2026-07-31 |
-| [Click Revenue](./practice/sql/click-revenue) | SQL | Medium | 2026-07-30 |
+| [Nobody We Know](./practice/sql/nobody-we-know) | SQL | Medium | 2026-07-30 |
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-07-29 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-07-24 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-12 |
