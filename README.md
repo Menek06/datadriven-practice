@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Average Session Duration](./practice/sql/average-session-duration) | SQL | Hard | 2026-07-11 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-07-09 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-07-05 |
-| [Highest and Lowest Cloud Costs](./practice/sql/highest-and-lowest-cloud-costs) | SQL | Medium | 2026-07-02 |
+| [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-07-02 |
 | [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-06-28 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-06-27 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-06-26 |
