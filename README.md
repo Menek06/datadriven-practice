@@ -26,7 +26,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-06-28 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-06-27 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-06-26 |
-| [Three Lowest Distinct Cloud Cost Amounts](./practice/sql/three-lowest-distinct-cloud-cost-amounts) | SQL | Easy | 2026-06-26 |
+| [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-06-26 |
 | [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-06-24 |
 | [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-06-23 |
 | [Top API Caller](./practice/sql/top-api-caller) | SQL | Medium | 2026-06-22 |
