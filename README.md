@@ -38,7 +38,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-06-17 |
 | [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-06-16 |
 | [The Threshold](./practice/sql/the-threshold) | SQL | Hard | 2026-06-15 |
-| [Reviews Per Reviewer](./practice/sql/reviews-per-reviewer) | SQL | Easy | 2026-06-14 |
+| [Waiting for Review](./practice/sql/waiting-for-review) | SQL | Easy | 2026-06-14 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-06-14 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-06-10 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-06-10 |
