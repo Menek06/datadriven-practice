@@ -23,7 +23,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-07-09 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-07-05 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-07-02 |
-| [First Build per Repository](./practice/sql/first-build-per-repository) | SQL | Easy | 2026-06-28 |
+| [Breaking Ground](./practice/sql/breaking-ground) | SQL | Easy | 2026-06-28 |
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-06-27 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-06-26 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-06-26 |
