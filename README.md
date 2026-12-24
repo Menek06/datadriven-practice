@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Three Days Short](./practice/sql/three-days-short) | SQL | Medium | 2026-07-29 |
 | [Sight Unseen](./practice/sql/sight-unseen) | SQL | Medium | 2026-07-24 |
 | [Low Uptime Services](./practice/sql/low-uptime-services) | SQL | Easy | 2026-07-12 |
-| [Average Session Duration](./practice/sql/average-session-duration) | SQL | Hard | 2026-07-11 |
+| [Lost Connection](./practice/sql/lost-connection) | SQL | Hard | 2026-07-11 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-07-09 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-07-05 |
 | [Pennies From the Cloud](./practice/sql/pennies-from-the-cloud) | SQL | Medium | 2026-07-02 |
