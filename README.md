@@ -29,7 +29,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-06-26 |
 | [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-06-24 |
 | [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-06-23 |
-| [Top API Caller](./practice/sql/top-api-caller) | SQL | Medium | 2026-06-22 |
+| [Caller Unknown](./practice/sql/caller-unknown) | SQL | Medium | 2026-06-22 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-06-22 |
 | [No Middle Ground](./practice/sql/no-middle-ground) | SQL | Hard | 2026-06-21 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-06-20 |
