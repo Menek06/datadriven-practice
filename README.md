@@ -42,7 +42,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-06-14 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-06-10 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-06-10 |
-| [The Named Transaction](./practice/sql/the-named-transaction) | SQL | Medium | 2026-06-10 |
+| [Known Only by Number](./practice/sql/known-only-by-number) | SQL | Medium | 2026-06-10 |
 | [Where the Money Burns](./practice/sql/where-the-money-burns) | SQL | Easy | 2026-06-08 |
 
 <!-- datadriven:index:end -->
