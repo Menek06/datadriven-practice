@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [When the Build Breaks](./practice/sql/when-the-build-breaks) | SQL | Medium | 2026-06-27 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-06-26 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-06-26 |
-| [Low Latency API Calls](./practice/sql/low-latency-api-calls) | SQL | Easy | 2026-06-24 |
+| [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-06-24 |
 | [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-06-23 |
 | [Caller Unknown](./practice/sql/caller-unknown) | SQL | Medium | 2026-06-22 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-06-22 |
