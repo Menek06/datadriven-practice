@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-06-26 |
 | [Less Than Nothing](./practice/sql/less-than-nothing) | SQL | Easy | 2026-06-26 |
 | [Quick to Answer](./practice/sql/quick-to-answer) | SQL | Easy | 2026-06-24 |
-| [Profitable Categories by Price](./practice/sql/profitable-categories-by-price) | SQL | Easy | 2026-06-23 |
+| [Shelf Esteem](./practice/sql/shelf-esteem) | SQL | Easy | 2026-06-23 |
 | [Caller Unknown](./practice/sql/caller-unknown) | SQL | Medium | 2026-06-22 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-06-22 |
 | [No Middle Ground](./practice/sql/no-middle-ground) | SQL | Hard | 2026-06-21 |
