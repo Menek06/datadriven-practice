@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-06-22 |
 | [No Middle Ground](./practice/sql/no-middle-ground) | SQL | Hard | 2026-06-21 |
 | [Who Comes Early](./practice/sql/who-comes-early) | SQL | Hard | 2026-06-20 |
-| [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-06-19 |
+| [The Mood at Work](./practice/sql/the-mood-at-work) | SQL | Medium | 2026-06-19 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-06-18 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-06-17 |
 | [Best Seats in the Store](./practice/sql/best-seats-in-the-store) | SQL | Medium | 2026-06-16 |
