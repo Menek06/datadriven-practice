@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Peak Satisfaction](./practice/sql/peak-satisfaction) | SQL | Medium | 2026-06-19 |
 | [Present and Accounted For](./practice/sql/present-and-accounted-for) | SQL | Hard | 2026-06-18 |
 | [The Footprint](./practice/sql/the-footprint) | SQL | Medium | 2026-06-17 |
-| [Top Products per Category](./practice/sql/top-products-per-category) | SQL | Medium | 2026-06-16 |
+| [Best Seats in the Store](./practice/sql/best-seats-in-the-store) | SQL | Medium | 2026-06-16 |
 | [The Threshold](./practice/sql/the-threshold) | SQL | Hard | 2026-06-15 |
 | [Waiting for Review](./practice/sql/waiting-for-review) | SQL | Easy | 2026-06-14 |
 | [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-06-14 |
