@@ -39,7 +39,7 @@ Scored work from [DataDriven](https://datadriven.io/u/kebsik667), committed here
 | [Best Seats in the Store](./practice/sql/best-seats-in-the-store) | SQL | Medium | 2026-06-16 |
 | [The Threshold](./practice/sql/the-threshold) | SQL | Hard | 2026-06-15 |
 | [Waiting for Review](./practice/sql/waiting-for-review) | SQL | Easy | 2026-06-14 |
-| [Average Build Duration by Repo](./practice/sql/average-build-duration-by-repo) | SQL | Easy | 2026-06-14 |
+| [Waiting on Green](./practice/sql/waiting-on-green) | SQL | Easy | 2026-06-14 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-06-10 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-06-10 |
 | [Known Only by Number](./practice/sql/known-only-by-number) | SQL | Medium | 2026-06-10 |
